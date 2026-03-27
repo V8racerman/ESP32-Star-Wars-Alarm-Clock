@@ -1,3 +1,9 @@
+/*
+ESP32 Star Wars Alarm Clock
+by Alan Collinson
+Version 1
+27/03/2026
+*/
 #include <Arduino.h>
 #include <Wire.h>
 #include <SPI.h>
